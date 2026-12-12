@@ -69,4 +69,6 @@ swift build -c release
 
 本地测试用 `swift test`，测试不会点击微信。早期探索参考了 [pengyulong/wechat-favorites-exporter](https://github.com/pengyulong/wechat-favorites-exporter) 的思路，感谢原作者。见[第三方说明](THIRD_PARTY_NOTICES.md)。
 
-本仓库目前公开供查看和讨论，项目自身的授权条款尚未选定。
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)。欢迎使用、修改、分发和商用。请在软件的所有副本或实质性部分中保留版权声明和许可声明。
